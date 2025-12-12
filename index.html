@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenzie Rayhan Al Hasny</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Press Start 2P', cursive; /* Pixel Game Font */
+            background: url('https://i.imgur.com/eWipztn.jpeg'); /* Mario Wonder background */
+            background-size: cover;
+            background-attachment: fixed;
+            color: #001f3f; /* Navy */
+            text-shadow: none;
+        }
+
+        nav {
+            width: 100%;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            backdrop-filter: blur(6px);
+        }
+
+        nav a {
+            color: #001f3f; /* Navy */
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            transform: scale(1.2);
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 120px 20px 40px;
+            text-align: center;
+            animation: fadeIn 1.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 0 20px #000;
+            animation: popUp 1.2s ease;
+        }
+
+        @keyframes popUp {
+            0% { transform: scale(0); }
+            100% { transform: scale(1); }
+        }
+
+        .video-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 90%;
+            max-width: 700px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 0 15px #000;
+        }
+
+        .thanks {
+            font-size: 40px;
+            font-weight: bold;
+            margin-top: 20px;
+            animation: bounce 1.8s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#video">Video</a>
+    <a href="#thanks">Thanks</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <img class="profile-img" src="https://i.imgur.com/9haN0kD.png" alt="Kenzie">
+    <h1 style="font-size: 45px; margin-top: 20px;">KENZIE RAYHAN AL HASNY</h1>
+    <h2 style="font-size: 22px; margin-top: -10px;">JAJANG MEONG CREATOR</h2>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="background: #001f3f; color: white;">
+    <h1 style="font-size: 36px; margin-bottom: 20px;">About Kenzie</h1>
+    <p style="font-size: 20px; max-width: 600px;">
+        Kenzie berusia <span id="age"></span> tahun.<br>
+        Hobi Kenzie adalah bermain game dan membuat design grafis.<br>
+        Makanan favoritnya adalah Burger.
+    </p>
+</section>
+
+<script>
+    const birthYear = 2017;
+    const currentYear = new Date().getFullYear();
+    document.getElementById("age").innerText = currentYear - birthYear;
+</script>
+
+<!-- VIDEO -->
+<section id="video">
+    <h1 style="font-size: 36px; margin-bottom: 20px;">Kenzie Video Collection</h1>
+
+    <div class="video-thumbs" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; width: 90%; max-width: 900px;">
+
+        <a href="https://www.youtube.com/watch?v=KUoTdLB9l9c" target="_blank" style="text-decoration: none;">
+            <img src="https://img.youtube.com/vi/KUoTdLB9l9c/hqdefault.jpg" style="width:100%; border-radius:15px; box-shadow:0 0 15px #000; transition:0.3s;">
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=0asuM0K0GQ4" target="_blank" style="text-decoration: none;">
+            <img src="https://img.youtube.com/vi/0asuM0K0GQ4/hqdefault.jpg" style="width:100%; border-radius:15px; box-shadow:0 0 15px #000; transition:0.3s;">
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=KjVmYrKKHI0" target="_blank" style="text-decoration: none;">
+            <img src="https://img.youtube.com/vi/KjVmYrKKHI0/hqdefault.jpg" style="width:100%; border-radius:15px; box-shadow:0 0 15px #000; transition:0.3s;">
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=y9tR5Um4f3s" target="_blank" style="text-decoration: none;">
+            <img src="https://img.youtube.com/vi/y9tR5Um4f3s/hqdefault.jpg" style="width:100%; border-radius:15px; box-shadow:0 0 15px #000; transition:0.3s;">
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=6r53ZFS4A6A" target="_blank" style="text-decoration: none;">
+            <img src="https://img.youtube.com/vi/6r53ZFS4A6A/hqdefault.jpg" style="width:100%; border-radius:15px; box-shadow:0 0 15px #000; transition:0.3s;">
+        </a>
+
+    </div>
+</section>
+
+<!-- THANK YOU -->
+<section id="thanks" style="background: #001f3f; color: white;">
+    <div class="thanks">TERIMA KASIH SUDAH MAMPIR!</div>
+</section>
+
+</body>
+</html>
